@@ -6,5 +6,9 @@ Taskmanager is a small app that was made for keeping records of information. Inf
 
 ## HOW TO USE
 
-![normal](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/taskmanager.jpg)
+![Normal](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/taskmanager.jpg)
 
+This is the normal view of the application. It has no data inside it so it can't display anything at the moment so let's add
+some data to it.
+
+![Add](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/add.jpg)
