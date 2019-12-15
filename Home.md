@@ -19,6 +19,6 @@ This is the normal view of the application. User has two input fields where he/s
 After user has clicked the list button the application will save the data to database and display it. The listed data has two manage options "edit" and "delete". Once user clicks delete the information will be removed from the database and is no longer displayed on the screen.
 
 ### Edit and Update
-https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/edit_and_update.jpg
+![edit and update](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/edit_and_update.jpg)
 
 When user has clicked "edit" button the application will fetch the data of that row from the database, using the row id. The data is then displayed in the two input fields and can now be edited. The "list" button will turn in to Update button after edit has been clicked. Once the user clicks "Update" the information that the input fields currently have will be saved over the old information. 
