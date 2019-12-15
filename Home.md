@@ -11,5 +11,5 @@ Normal View
 This is the normal view of the application. User has two input fields where he/she can insert information and list it to the database and after that the application will fetch the data and display it. It has no data inside it so it can't display anything at the moment so let's add some data to it.
 
 
-
+Add information
 ![Add](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/add.jpg)
