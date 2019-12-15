@@ -6,14 +6,19 @@ Taskmanager is a small app that was made for keeping records of information. Inf
 
 ## HOW TO USE
 
-Normal View
+### Normal View
 ![Normal](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/taskmanager.jpg)
 This is the normal view of the application. User has two input fields where he/she can insert information and list it to the database and after that the application will fetch the data and display it. It has no data inside it so it can't display anything at the moment. Clear button is used to remove all the listed items at the same time, this also resets the database id numbering.
 
 
-Add information
+### Add information
 ![Add](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/add.jpg)
 
-Display information
+### Display information
 ![Display](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/display.jpg)
-After user has pressed the list button the application will save the data to database and display it. The listed data has two manage options "edit" and "delete". Once user clicks delete the information will be removed from the database and is no longer displayed on the screen.
+After user has clicked the list button the application will save the data to database and display it. The listed data has two manage options "edit" and "delete". Once user clicks delete the information will be removed from the database and is no longer displayed on the screen.
+
+### Edit and Update
+https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/edit_and_update.jpg
+
+When user has clicked "edit" button the application will fetch the data of that row from the database, using the row id. The data is then displayed in the two input fields and can now be edited. The "list" button will turn in to Update button after edit has been clicked. Once the user clicks "Update" the information that the input fields currently have will be saved over the old information. 
