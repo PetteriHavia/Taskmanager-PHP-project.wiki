@@ -16,7 +16,7 @@ This is the normal view of the application. User has two input fields where he/s
 
 ### Display information
 ![Display](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/display.jpg)
-After user has clicked the list button the application will save the data to database and display it. The listed data has two manage options "edit" and "delete". Once user clicks delete the information will be removed from the database and is no longer displayed on the screen.
+After user has clicked the list button the application will save the data to database and displays them. The listed data has two manage options "edit" and "delete". Once user clicks delete button the information will be removed from the database and is no longer displayed on the screen.
 
 ### Edit and Update
 ![edit and update](https://github.com/PetteriHavia/Taskmanager-PHP-project/blob/master/Wiki%20images/edit_and_update.jpg)
