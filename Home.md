@@ -6,4 +6,4 @@ Taskmanager is a small app that was made for keeping records of information. Inf
 
 HOW TO USE
 
-![Taskmanager](file:///C:/Users/petsk/OneDrive/Ty%C3%B6p%C3%B6yt%C3%A4/taskmanager.jpg)
+[Taskmanager](file:///C:/Users/petsk/OneDrive/Ty%C3%B6p%C3%B6yt%C3%A4/taskmanager.jpg)
